@@ -26,3 +26,4 @@ Day-XX/
 | **Day 04** | Cloud Service Models (IaaS, PaaS, SaaS), Hybrid Cloud & Multi-Cloud | [Day-04/README.md](Day-04/README.md) |
 | **Day 05** | Azure Subscription, Directory, IAM, Resource Groups & Tags | [Day-05/README.md](Day-05/README.md) |
 | **Day 06** | Role Assignments, Time-Based Access, Resource Locks & Storage | [Day-06/README.md](Day-06/README.md) |
+| **Day 07** | Azure Resource Manager (ARM), IaC Tools, Multi-Cloud Hierarchy, Entra ID, RBAC & GCP IAM | [Day-07/README.md](Day-07/README.md) |
