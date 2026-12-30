@@ -1,7 +1,5 @@
 # Day 7 – Azure Resource Manager (ARM), IaC Tools, Multi-Cloud Hierarchy, Entra ID, RBAC & GCP IAM
 
-# Day 7 – Azure Resource Manager (ARM), IaC Tools, Multi-Cloud Hierarchy, Entra ID, RBAC &amp; GCP IAM
-
 **Date:** 29 December 2026 **Goal:** Understand how Azure Resource Manager (ARM) works under the hood, learn core ARM and IaC terminologies (Terraform, Ansible, PowerShell, Bicep), compare cloud resource hierarchies across **Azure, AWS, and GCP**, clarify **Microsoft Entra ID**, master **Azure RBAC (Scope &amp; Role Assignments)**, and learn **GCP IAM** roles and inheritance.
 
 ---
